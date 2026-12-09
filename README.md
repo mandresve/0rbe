@@ -67,6 +67,8 @@ The easiest way: open PortMaster on your device and install **0RBE** from the li
 
 To install by hand, download [`0rbe.zip`](https://github.com/mandresve/0rbe/releases/latest/download/0rbe.zip) from the [latest release](https://github.com/mandresve/0rbe/releases/latest) and copy it **as downloaded** (don't unzip and re-zip it) into PortMaster's `autoinstall` folder and open PortMaster. Then launch 0RBE from Ports.
 
+You can also copy the port by hand: [`0RBE.sh`](0RBE.sh) and the [`0rbe/`](0rbe) folder in this repository are the latest release's zip, unzipped. Copy both into your firmware's ports folder (for example `ports/` or `Roms/PORTS/`, next to the other ports) and launch 0RBE from Ports.
+
 <details>
 <summary><b>NextUI / MinUI / NX Redux pak (2.0 only)</b></summary>
 
@@ -118,7 +120,7 @@ Only what has actually run is listed; "not listed" means nobody has reported it 
 
 | Device | Firmware | Screen | Result |
 |---|---|---|---|
-| Trimui Brick Pro | NextUI, MinUI, NX Redux | 1024×768 (4:3) | ✅ developer's device |
+| Trimui Brick Pro | NextUI, MinUI, NX Redux | 1024×768 (4:3) | ✅ developer's device — 3.5: everything that worked in 2.0 works |
 | RG CubeXX | muOS Andromeda | 720×720 (1:1) | ✅ 3.0 beta: all checks passed (on 2.0, ABXY did nothing — fixed) |
 | Retroid Pocket 5 | ROCKNIX | 1920×1080 (16:9) | ✅ works (3.x beta; an early build wasn't fullscreen — fixed) |
 | XF40H | ROCKNIX (Aurknix) | 720×720 (1:1) | ✅ works (3.x beta) |
