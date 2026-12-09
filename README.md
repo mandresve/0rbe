@@ -114,7 +114,11 @@ Only what has actually run is listed; "not listed" means nobody has reported it 
 |---|---|---|---|
 | Trimui Brick Pro | NextUI, MinUI, NX Redux | 1024×768 (4:3) | ✅ developer's device |
 | RG CubeXX | muOS Andromeda | 720×720 (1:1) | ✅ 3.0 beta: all checks passed (on 2.0, ABXY did nothing — fixed) |
-| Retroid Pocket 5 | ROCKNIX | 1920×1080 (16:9) | ⚠️ not fullscreen on an early build — fixed in 2.0, retest pending |
+| Retroid Pocket 5 | ROCKNIX | 1920×1080 (16:9) | ✅ works (3.x beta; an early build wasn't fullscreen — fixed) |
+| XF40H | ROCKNIX (Aurknix) | 720×720 (1:1) | ✅ works (3.x beta) |
+| Trimui Brick Hammer | MinUI, NextUI | 1024×768 (4:3) | ✅ works (3.x beta) |
+| muOS device | muOS | — | ✅ works (3.x beta) |
+| 640×480 device | — | 640×480 (4:3) | ✅ works (3.x beta) |
 
 Tried it on another device? Please report it (see *Feedback*). What to test and what is still missing: [`docs/TEST-MATRIX.md`](docs/TEST-MATRIX.md).
 
