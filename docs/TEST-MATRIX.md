@@ -15,15 +15,15 @@ Ensure your game has been tested on all major CFWs:
 -> [ ] Libmali
 -> [ ] Panfrost
 -> [ ] Adreno (Optional)
-- [ ] NXRedux (TrimUI Brick Pro)
+- [x] NXRedux (TrimUI Brick Pro)
 
 ### Resolution Tests
 Test all major resolutions:
 - [ ] 480x320 (Optional)
 - [ ] 640x480
 - [ ] 720x720 (Optional)
-- [ ] Higher resolutions (e.g., 1280x720)
-- [ ] 1024x768 (TrimUI Brick Pro)
+- [x] Higher resolutions (e.g., 1280x720)
+- [x] 1024x768 (TrimUI Brick Pro)
 
 ## 1. What to test (any device)
 
