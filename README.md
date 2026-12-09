@@ -62,7 +62,7 @@ To install by hand, download [`0rbe.zip`](https://github.com/mandresve/0rbe/rele
 <details>
 <summary><b>NextUI / MinUI / NX Redux pak (2.0 only)</b></summary>
 
-Version 2.0 was also released as a tool pak for the Trimui Brick / Brick Pro; later versions are PortMaster only. Download [`0rbe.pak.zip`](https://github.com/mandresve/0rbe/releases/download/v2.0/0rbe.pak.zip), extract it and copy the whole `0rbe.pak` folder to the SD card:
+Version 2.0 was also released as a tool pak for the Trimui Brick / Brick Pro. The pak is no longer supported: later versions are PortMaster only (to keep your progress, copy `Orbe/save.txt` to `ports/0rbe/conf/save.txt`). Download [`0rbe.pak.zip`](https://github.com/mandresve/0rbe/releases/download/v2.0/0rbe.pak.zip), extract it and copy the whole `0rbe.pak` folder to the SD card:
 
 ```
 /Tools/tg5040/0rbe.pak/launch.sh
@@ -111,7 +111,7 @@ Only what has actually run is listed; "not listed" means nobody has reported it 
 | Device | Firmware | Screen | Result |
 |---|---|---|---|
 | Trimui Brick Pro | NextUI, MinUI, NX Redux | 1024×768 (4:3) | ✅ developer's device |
-| RG CubeXX | muOS Andromeda | 720×720 (1:1) | ❌ ABXY did nothing, R1 / L2 acted as Start — fix coming in 2.1 |
+| RG CubeXX | muOS Andromeda | 720×720 (1:1) | ❌ ABXY did nothing, R1 / L2 acted as Start — fix coming in 3.0 |
 | Retroid Pocket 5 | ROCKNIX | 1920×1080 (16:9) | ⚠️ not fullscreen on an early build — fixed in 2.0, retest pending |
 
 Tried it on another device? Please report it (see *Feedback*). What to test and what is still missing: [`docs/TEST-MATRIX.md`](docs/TEST-MATRIX.md).
