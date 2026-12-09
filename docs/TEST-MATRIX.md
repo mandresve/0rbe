@@ -1,6 +1,7 @@
 # Testing matrix — what to test, and what has been reported
 
-Legend: ✅ yes · ◐ partly answered · ⚠️ with problems · ❌ no · ⬜ not reported.
+Legend: ✅ yes · ◐ partly answered (e.g. "works", without going through the questions) · ⚠️ with problems · ❌ no ·
+⬜ not reported.
 
 ## Submission Requirements
 
@@ -45,7 +46,7 @@ even "it doesn't start".
 
 ```
 Device / firmware + version / screen:  (e.g. RG35XX H / muOS 2508.1 / 640x480)
-Version:                               (e.g. 2.1)
+Version:                               (shown on the About screen, e.g. 3.0 BETA)
 1-6:                                   (short answers; for 4: smooth / playable / too slow)
 Problems:                              (what you did, what happened; a photo helps)
 ```
@@ -62,20 +63,20 @@ Please attach **`ports/0rbe/log.txt`**: it lists your screen, renderer, memory a
 | RG CubeXX | muOS Andromeda | 720×720 | 2.0 | ✅ | ⬜ | ❌ | ✅ | ✅ | ⬜ | tester, 2026-12-06; `docs/logs/testers/2026-12-06-rg-cubexx-muos.txt` |
 | RG CubeXX | muOS Andromeda | 720×720 | 3.0 beta | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | tester, 2026-12-08 ("all tests passed") |
 | Retroid Pocket 5 | ROCKNIX | 1920×1080 | 2.0 (pre-fix) | ⚠️ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | tester, 2026-11-16 |
-| Retroid Pocket 5 | ROCKNIX | 1920×1080 | 3.x beta | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | owner's summary, 2026-12-09 |
-| XF40H | ROCKNIX (Aurknix) | 720×720 | 3.x beta | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | owner's summary, 2026-12-09 |
-| Trimui Brick Hammer | MinUI, NextUI | 1024×768 | 3.x beta | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | owner's summary, 2026-12-09 |
-| (muOS device) | muOS | — | 3.x beta | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | owner's summary, 2026-12-09 |
-| (640×480 device) | — | 640×480 | 3.x beta | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | owner's summary, 2026-12-09 |
+| Retroid Pocket 5 | ROCKNIX | 1920×1080 | 3.x beta | ✅ | ◐ | ◐ | ◐ | ◐ | ◐ | owner's summary, 2026-12-09 ("tested")|
+| XF40H | ROCKNIX (Aurknix) | 720×720 | 3.x beta | ✅ | ◐ | ◐ | ◐ | ◐ | ◐ | owner's summary, 2026-12-09 ("OK")|
+| Trimui Brick Hammer | MinUI, NextUI | 1024×768 | 3.x beta | ✅ | ◐ | ◐ | ◐ | ◐ | ◐ | owner's summary, 2026-12-09 ("OK")|
+| (muOS device) | muOS | — | 3.x beta | ✅ | ◐ | ◐ | ◐ | ◐ | ◐ | owner's summary, 2026-12-09 ("tested")|
+| (640×480 device) | — | 640×480 | 3.x beta | ✅ | ◐ | ◐ | ◐ | ◐ | ◐ | owner's summary, 2026-12-09 ("OK")|
 
 ## 3. Screen sizes
 
 | Screen | 480×320 | 640×480 | 720×720 | 1024×768 | 1280×720 | 1920×1080 |
 |---|---|---|---|---|---|---|
-| Title | ⬜ | ✅ | ✅ | ✅ | ⬜ | ✅ |
-| Galaxy map | ⬜ | ✅ | ✅ | ✅ | ⬜ | ✅ |
-| Play (HUD, banners) | ⬜ | ✅ | ✅ | ✅ | ⬜ | ✅ |
-| Pause, results | ⬜ | ✅ | ✅ | ✅ | ⬜ | ✅ |
-| Shop | ⬜ | ✅ | ✅ | ✅ | ⬜ | ✅ |
-| Records | ⬜ | ✅ | ✅ | ✅ | ⬜ | ✅ |
-| Settings, controls, about | ⬜ | ✅ | ✅ | ✅ | ⬜ | ✅ |
+| Title | ⬜ | ◐ | ✅ | ✅ | ⬜ | ◐ |
+| Galaxy map | ⬜ | ◐ | ✅ | ✅ | ⬜ | ◐ |
+| Play (HUD, banners) | ⬜ | ◐ | ✅ | ✅ | ⬜ | ◐ |
+| Pause, results | ⬜ | ◐ | ✅ | ✅ | ⬜ | ◐ |
+| Shop | ⬜ | ◐ | ✅ | ✅ | ⬜ | ◐ |
+| Records | ⬜ | ◐ | ✅ | ✅ | ⬜ | ◐ |
+| Settings, controls, about | ⬜ | ◐ | ✅ | ✅ | ⬜ | ◐ |
