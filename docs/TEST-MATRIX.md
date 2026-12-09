@@ -9,20 +9,21 @@ Ensure your game has been tested on all major CFWs:
 
 - [ ] AmberELEC
 - [ ] dArkOS
-- [ ] muOS
+- [x] muOS
 - [ ] Knulli
-- ROCKNIX
+- [x] ROCKNIX (Retroid Pocket 5; XF40H on Aurknix)
 -> [ ] Libmali
 -> [ ] Panfrost
--> [ ] Adreno (Optional)
+-> [x] Adreno (Optional) (Retroid Pocket 5)
 - [x] NXRedux (TrimUI Brick Pro)
+- [x] MinUI, NextUI (TrimUI Brick Hammer)
 
 ### Resolution Tests
 Test all major resolutions:
 - [ ] 480x320 (Optional)
-- [ ] 640x480
-- [ ] 720x720 (Optional)
-- [x] Higher resolutions (e.g., 1280x720)
+- [x] 640x480
+- [x] 720x720 (Optional)
+- [x] Higher resolutions (e.g., 1280x720) — 1920x1080 (Retroid Pocket 5)
 - [x] 1024x768 (TrimUI Brick Pro)
 
 ## 1. What to test (any device)
@@ -61,15 +62,20 @@ Please attach **`ports/0rbe/log.txt`**: it lists your screen, renderer, memory a
 | RG CubeXX | muOS Andromeda | 720×720 | 2.0 | ✅ | ⬜ | ❌ | ✅ | ✅ | ⬜ | tester, 2026-12-06; `docs/logs/testers/2026-12-06-rg-cubexx-muos.txt` |
 | RG CubeXX | muOS Andromeda | 720×720 | 3.0 beta | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | tester, 2026-12-08 ("all tests passed") |
 | Retroid Pocket 5 | ROCKNIX | 1920×1080 | 2.0 (pre-fix) | ⚠️ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | tester, 2026-11-16 |
+| Retroid Pocket 5 | ROCKNIX | 1920×1080 | 3.x beta | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | owner's summary, 2026-12-09 |
+| XF40H | ROCKNIX (Aurknix) | 720×720 | 3.x beta | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | owner's summary, 2026-12-09 |
+| Trimui Brick Hammer | MinUI, NextUI | 1024×768 | 3.x beta | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | owner's summary, 2026-12-09 |
+| (muOS device) | muOS | — | 3.x beta | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | owner's summary, 2026-12-09 |
+| (640×480 device) | — | 640×480 | 3.x beta | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | owner's summary, 2026-12-09 |
 
 ## 3. Screen sizes
 
 | Screen | 480×320 | 640×480 | 720×720 | 1024×768 | 1280×720 | 1920×1080 |
 |---|---|---|---|---|---|---|
-| Title | ⬜ | ⬜ | ⬜ | ✅ | ⬜ | ⬜ |
-| Galaxy map | ⬜ | ⬜ | ⬜ | ✅ | ⬜ | ⬜ |
-| Play (HUD, banners) | ⬜ | ⬜ | ⬜ | ✅ | ⬜ | ⬜ |
-| Pause, results | ⬜ | ⬜ | ⬜ | ✅ | ⬜ | ⬜ |
-| Shop | ⬜ | ⬜ | ⬜ | ✅ | ⬜ | ⬜ |
-| Records | ⬜ | ⬜ | ⬜ | ✅ | ⬜ | ⬜ |
-| Settings, controls, about | ⬜ | ⬜ | ⬜ | ✅ | ⬜ | ⬜ |
+| Title | ⬜ | ✅ | ✅ | ✅ | ⬜ | ✅ |
+| Galaxy map | ⬜ | ✅ | ✅ | ✅ | ⬜ | ✅ |
+| Play (HUD, banners) | ⬜ | ✅ | ✅ | ✅ | ⬜ | ✅ |
+| Pause, results | ⬜ | ✅ | ✅ | ✅ | ⬜ | ✅ |
+| Shop | ⬜ | ✅ | ✅ | ✅ | ⬜ | ✅ |
+| Records | ⬜ | ✅ | ✅ | ✅ | ⬜ | ✅ |
+| Settings, controls, about | ⬜ | ✅ | ✅ | ✅ | ⬜ | ✅ |
