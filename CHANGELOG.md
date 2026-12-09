@@ -3,6 +3,143 @@
 All notable changes to 0RBE, by version, newest first. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Downloads: [releases](https://github.com/mandresve/0rbe/releases) · [PortMaster](https://portmaster.games/port/?name=0rbe).
 
+## [3.5] — 2026-12-09
+
+3.5 is the first full release since 2.0: the 3.0 beta, everything built after it for testing (the 3.1 and 3.2 betas, never released on their own) and a refinement pass.
+
+### Added
+- A **guided tutorial** is the first Journey level: twelve steps on one board — aim, match, shoot through a gap, swap, chain reactions, power-ups, comets, the Nova, mirrors, EM fields and portals, then clearing the board. The chain waits for you at every step. Replay it from Settings → Tutorial. It replaces the old first-time tips.
+- **The hidden transmission on About now comes with a reward.**
+- **The music plays from tracker modules** built into the game, with crisper instruments.
+- **Tunnels and bridges**: wormholes became real tunnels — orbs slide in under an arched roof and come out from under
+  it — and where a track crosses a tunnel, it passes over it on a bridge.
+- **Button badges**: button names in the hints ("A: SELECT"), the controls screen, the tutorial and the NOVA READY plate
+  are drawn as buttons — round and colored for A, B, X and Y, pills for L1, R1, START, SELECT and the D-pad.
+- **Levels build to a climax**: levels last longer; the chain eases off for two seconds after you clear six orbs or
+  more, and a FINAL RUSH speeds it up once the core is nearly charged.
+- **Ace medals**: every Journey level has an ACE time (on the level card, the map and counting down beside the level
+  number). Pass the level within it for a gold medal and 25 stardust; medals shine on the map.
+- **Win streak at stake**: in the Journey, a STREAK badge beside your stardust shows your run of wins (it pulses when
+  the chain nears the hole).
+- **Daily Orbit share code**: the results show a code with the day and your score (for example
+  `D20261208-45210-7K`) to post in the Discord thread and compare.
+- **The snap-back**: when a gap closes and the chain slams back together, you hear a heavy magnetic clack and feel it.
+  The more orbs and the faster they come, the bigger the hit.
+- **The Nova looks like a power**: bright multicolor plasma at the core when it's ready, and in flight.
+- **More varied levels** from level 6: tight coils that close in on the core, spirals broken by tunnels, and tracks
+  with loop-de-loops whose crossings dive through tunnels. Levels from 6 on may have a new layout.
+
+### Changed
+- Clearing the whole track before the core is charged no longer leaves single orbs trickling out to pick off: the chain rolls back in fast, as at the start of the level.
+- The music stops while the game is paused and picks up where it left off. It also presses on as the chain nears the red zone — the full band comes in and the tempo starts rising — and inside the red it plays faster still and throbs with the heartbeat.
+- **Stardust can't be farmed any more**: replaying a level you've already won pays only for a new star or a first ace medal (the level card and the results say so); Endless and Time Attack pay a tenth of what they did; the Daily Orbit can be won once a day — a new orbit opens tomorrow.
+- **Snap-backs build up with distance**: when a gap closes, the two ends start pulling together gently and speed up progressively — the farther apart they were, the harder they hit.
+- **Eight more songs, and less repetition** — Journey levels no longer play their sector's song for twenty levels:
+  they rotate through fourteen songs, so the next level always sounds different; Endless changes song every three
+  minutes. The new ones: Pulsar, Low Tide, Solar Wind, Ice March, Dust Devil, Event Horizon, Crystal Garden and Neon
+  Transit.
+- **Richer music, and three new songs** — the songs keep their melodies but sound fuller: a chorus on the pads,
+  vibrato on the lead and echoes that give them space. New in the boss style: **Eclipse** and **Singularity** (the
+  bosses now take turns among three songs) and **Countdown**, Time Attack's own song.
+- **A nicer shop** — every item shows a little sample of itself (core ring, trail, sky, hole, orb color), prices come
+  with a stardust coin (gold when you can afford it), owned and equipped items wear pills, and the selected item's
+  name sits over the preview.
+- **Prettier stars and level selector** — the results stars sit in an arc and light up with a bouncy pop and a
+  shockwave (three stars earn a burst of rays); on the galaxy map the chosen level is locked on like a target, and the
+  info panel shows icons for what's on that level (mirrors, portals, fields, twin tracks…).
+- **Pause and Settings, redesigned** — Pause shows the menu beside this run so far (score, time, best combo and
+  chain, accuracy, orbs) and your special mission. Settings use switches for on/off, arrows for choices and a
+  volume meter, with the options grouped.
+- **Achievements, redesigned** — the Achievements tab now opens with four tiles like Statistics (unlocked, complete,
+  stardust won, the one you're closest to), and every achievement wears a badge — the tiered ones a medal: bronze,
+  silver, gold, platinum and beyond — with an icon for what it's about and a progress bar across the row. Ten new
+  ones: **Bank Shot** (matches off a mirror), **Ace Pilot** (ace medals), **Against the Clock** (Time Attack) — and one
+  secret.
+- **Better power-ups, and two new ones** — **Gravity Reverse** now kicks the chain back hard and eases out (it
+  carries it further); **Chain Freeze** lasts 5 s and the chain thaws gently instead of lurching; **Laser Sight** lasts
+  10 s and, being light, isn't bent by EM fields (mirrors still bounce it). New: **Spectrum** — your next 3 shots
+  are wild: each takes the color that makes the longer run where it lands; **Overcharge** — double points for 10 s (both from Journey level 15).
+- **The About screen keeps a secret.** Old-school players may find it.
+- **Sealed save** — progress and statistics are now stored in `save.dat`, a sealed file: hand-edited saves are
+  rejected (reset, the old file kept as `save.dat.bak`). Your old `save.txt` is carried over automatically.
+- **Mirrors, portals and EM fields** — new things on the board, introduced one at a time and growing more frequent and
+  stronger as you go: **mirrors** (from level 12) bounce your shots — bank shots reach orbs hiding behind them;
+  **portals** (from level 24) swallow the chain and spit it out across the board; **EM fields** (from level 36) bend
+  your shots. The aiming guide and the laser sight follow every bounce and bend.
+- **A level card you can read** — every level now waits for **[A]** (**[B]** goes back): the objective, the special
+  mission (required or bonus, or none this time), what's new on this level with an icon, and the colors in play.
+- **Precision aiming on Hard and Expert** — the crosshair can't roam the whole screen any more: it stays within a
+  ring around the core (closer on Expert), drawn faintly and lit where you aim. Relaxed, Normal and the Daily Orbit
+  keep the free crosshair.
+- **More kinds of level** — three new track layouts from the second sector on (and in the Daily Orbit, Endless and
+  Time Attack): the **star spiral** (a spiral swelling into three to five lobes), the **cascade** (columns of
+  switchbacks beside the core) and **switchback rings** (round the outside, a hairpin, then back round the inside
+  the other way). The first sector keeps its levels.
+- **Records, redesigned** — Statistics opens with four headline tiles, then your career (levels won, 3-star levels,
+  ace medals, goals, challenges, best win streak, stardust earned…) beside your personal bests (best combo, chain,
+  level score, longest Endless run) and feats (gap shots, comets, jackpots, power-ups, Novas, shield saves). A new
+  **Modes & Sectors** tab has a table per game mode (Time Attack included) and per sector.
+- **About, redesigned** — the game in numbers as tiles, the credits, and the exact build (the commit it was built
+  from), so a bug report can say which build it came from.
+- **New mode: Time Attack** — two minutes on the clock on an ever-faster board: score all you can. The last ten
+  seconds tick down in red; your best score, chain and combo are kept.
+- **Records to beat**: every Journey level keeps your fastest win, longest chain and best combo (Endless: your
+  longest run, chain and combo), so you can replay a level just to beat yourself.
+- **A new end-of-level summary**: the score on one side and "this run" on the other — time, chain, combo, accuracy,
+  orbs and how close the chain got — each with the record it's up against; a beaten record glows gold with a fanfare.
+- **A sky that reacts**: matches light up the nebula where they happen, chains and Fever streak the stars, the stars
+  lean toward where you aim, and as the chain nears the black hole the sky reddens and a red edge beats like a heart.
+- **A black hole that hunts**: from the middle of the track it grows, spins faster, reddens, throbs and pulls a stream
+  of sparks out of the leading orb; orbs close to it tremble.
+- **Livelier orbs**: a match pushes the orbs on both sides of the gap apart, and a shot's impact shoves its neighbours.
+- **Level clock**: the HUD shows how long the level has taken (mm:ss), next to the sector name.
+- **Swallowed means no stardust**: if the black hole swallows the chain in a Journey level or the Daily Orbit, the
+  stardust you collected goes in with it (the results show how much). Endless runs, which always end in the hole,
+  still pay.
+- **The shooter's colors depend on the level**: the harder the level, the more often it offers a color that isn't
+  on the board (never on Relaxed, rarely on Normal, often on Hard and Expert), so you swap (B) or throw an orb away
+  until the color you need comes — and the Nova charges more slowly.
+- **Livelier physics**: the core recoils when it fires and the next orb rolls out to the muzzle; swapping, the two
+  orbs trade places; the chain opens up smoothly for an inserted orb, which slides in from where it hit; a segment
+  snapping back knocks the whole chain back a little, with a ripple through the orbs it hits.
+- **Level goals depend on the difficulty**: on Relaxed and Normal a missed goal still passes the level, with one star;
+  on Hard and Expert the goal must be met.
+- The aiming guide (SELECT) is only on Relaxed; from Normal up, aim with the precise crosshair (hold X: a slower
+  crosshair, no guide line any more) and the Laser Sight.
+- New players start with the music at 5 and the effects at 10 (saved settings are kept).
+- **The HUD no longer covers the orbs**: each level places the challenge, Nova and power-up panels where the track
+  isn't. The level goal is announced on the level card (highlighted) and reminded in the pause menu instead of staying
+  on screen; banners say GOAL MET or GOAL MISSED as it happens.
+- **Finer finish everywhere:** glass panels with a lit top bevel and a softer two-layer shadow; softer text shadows;
+  menu selections with twinkling glints and a passing light sweep; glassy gradient progress bars with a glowing
+  edge; twinkling earned stars and engraved empty ones; stardust in its own capsule; button badges with depth;
+  a cinematic vignette on menu backgrounds and behind dialogs; screen fades through deep navy; banners land with
+  sparks.
+
+### Fixed
+- **Your progress is safe if the save can't be read** (a permissions problem or a card that isn't ready): the game
+  now plays without saving instead of starting fresh and overwriting your progress at the first autosave.
+- Long texts no longer spill out of their boxes (for example "TRAGADO POR EL AGUJERO NEGRO" on the results): text
+  steps down to a smaller size, then shrinks, until it fits; banners too.
+- The shop no longer stutters while browsing orb skins: skins are built a little at a time, the last four are kept,
+  and the next ones are prepared while you look.
+- When the Nova was ready, the orb at the core turned white and hid the color you were about to fire (reported by a
+  tester). The Nova is now bright multicolor plasma, and while it's ready the core's center shows the color A fires.
+
+## 3.1 beta (not released on its own; part of 3.5)
+
+### Changed
+- **Collection boosts grow with an item's value**: every item still adds to its tab's boost, but pricier items add
+  more (from +0.6% for the cheapest to about +2.4% for the dearest), up to about +25% for a full tab. Each item
+  not yet bought shows what it adds.
+- Gap-shot goals are easier: one gap shot before level 60, two after (it was up to four).
+
+### Added
+- **Collection perks** — new effects as your collection grows (items bought in all tabs): golden comets one in two
+  (10 items), the Nova meter starts a quarter full (25), challenges last 15 seconds (45), the black hole spits the
+  chain back once per level (70), double Jackpot points and stardust (95). The shop shows your collection and the
+  next perk.
+
 ## [3.0 beta] — 2026-12-08 (pre-release for testing)
 
 ### Changed
@@ -72,6 +209,7 @@ Downloads: [releases](https://github.com/mandresve/0rbe/releases) · [PortMaster
 - Crosshair aiming with the D-pad and both sticks; shop with cores and trails bought with stardust.
 - Graphics, sound effects and music all generated in code; English and Spanish.
 
+[3.5]: https://github.com/mandresve/0rbe/releases/tag/v3.5
 [3.0 beta]: https://github.com/mandresve/0rbe/releases/tag/v3.0-beta
 [2.0]: https://github.com/mandresve/0rbe/releases/tag/v2.0
 [1.0]: https://github.com/mandresve/0rbe

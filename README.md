@@ -25,7 +25,7 @@
 
 Shoot orbs from the energy core into a chain spiraling toward a black hole. Match three or more of a color, close the gaps to set off chain reactions, and keep the combo alive.
 
-**0RBE** is a small native program that makes everything as it runs: the orbs, skies, black holes, its own typeface, every sound effect and ten original songs are generated in code. No images, audio, fonts or extra libraries are bundled — just one binary and the system's SDL2.
+**0RBE** is a small native program that makes everything as it runs: the orbs, skies, black holes, its own typeface and every sound effect are generated in code, and its twenty-one original songs are tracker modules written as code and built into the program. No images, audio files, fonts or extra libraries are bundled — just one binary and the system's SDL2.
 
 <p align="center">
   <img src="images/fever.jpg" alt="Fever and combos on Twin Rivers" width="49%">
@@ -36,11 +36,16 @@ Shoot orbs from the energy core into a chain spiraling toward a black hole. Matc
 
 ## Features
 
-- **Three modes** — *Journey* across an endless galaxy map of six sectors with a boss every 10 levels, *Endless*, and a new *Daily Orbit* every day.
-- **Deep chain play** — combos up to ×10, gap shots, chain reactions, comets, the Nova orb and 8 power-ups.
+- **Four game modes** — *Journey* across an endless galaxy map of six sectors with a boss every 10 levels, *Endless*, a new *Daily Orbit* every day, and *Time Attack*: two minutes to score all you can.
+- **A guided tutorial** — the first level teaches every mechanic step by step, and the chain waits for you; replay it from Settings.
+- **Records to beat** — every level keeps your best time, chain and combo; the results screen shows what you're up against and lights up a record broken.
+- **19 track layouts** — spirals, star spirals, switchbacks, cascades, loops, tunnels and bridges.
+- **Deep chain play** — combos up to ×10, gap shots, chain reactions, comets, the Nova orb and 10 power-ups.
 - **Sector mechanics** — twin paths, rail cores, asteroid and frozen orbs, wormholes, and bosses that surge or move the black hole.
+- **Board mechanics** — mirrors that bank your shots, portals the chain dives through and EM fields that bend your shots, introduced one at a time.
+- **An original soundtrack** — 21 songs, three of them for the bosses, written for the game and played by its own tracker; the music presses on as the chain nears the black hole.
 - **Four difficulty curves** — Relaxed, Normal, Hard and Expert.
-- **Progression** — 116 achievements, a goal for every level, win streaks, statistics, and a shop with 100 cosmetics (cores, trails, orb skins, skies and black holes) bought with stardust.
+- **Progression** — 126 achievements (one of them secret), a goal for every level, win streaks, ace medals, detailed statistics, and a shop with 100 cosmetics (cores, trails, orb skins, skies and black holes) bought with stardust.
 - **Seven languages** — English, Español, Italiano, Français, Deutsch, Português, Nederlands.
 - **Any screen shape** — 4:3, 16:9 and 1:1 layouts around the same playfield; other shapes get thin bars.
 - **Vibration** on devices with a rumble motor or a controller that supports it.
@@ -53,11 +58,12 @@ Shoot orbs from the energy core into a chain spiraling toward a black hole. Matc
 
 ## Install
 
-> **0RBE 3.0 beta is out for testing** — required level goals, golden comets with a Jackpot, Orbit Challenges, shop boosts, a daily gift and the muOS controls fix. Get [`0rbe.zip` from the pre-release](https://github.com/mandresve/0rbe/releases/tag/v3.0-beta), install it the same way, and tell us how it runs (see [*Feedback*](#feedback)).
-
 0RBE is released for **PortMaster**, on any supported aarch64 handheld.
 
 The easiest way: open PortMaster on your device and install **0RBE** from the list ([port page](https://portmaster.games/port/?name=0rbe)).
+
+<!-- RELEASE: keep this line until PortMaster merges 3.5, then delete it (docs/release/release-3.5-runbook.md §6) -->
+> PortMaster's list still installs 2.0 while it reviews 3.5; for 3.5 now, install the zip by hand (below).
 
 To install by hand, download [`0rbe.zip`](https://github.com/mandresve/0rbe/releases/latest/download/0rbe.zip) from the [latest release](https://github.com/mandresve/0rbe/releases/latest) and copy it **as downloaded** (don't unzip and re-zip it) into PortMaster's `autoinstall` folder and open PortMaster. Then launch 0RBE from Ports.
 
@@ -86,8 +92,8 @@ Launch 0RBE from **Tools**. On PortMaster-capable firmware, prefer the PortMaste
 | A / R2 | Shoot · confirm |
 | B / L2 | Swap the next orb · back |
 | Y | Fire the Nova orb (when ready) |
-| Select | Aim guide on / off |
-| L3 / R3 | Center the crosshair |
+| Select | Aim guide on / off (Relaxed difficulty) |
+| L1 + R1 · L3 / R3 | Center the crosshair |
 | Start / Menu | Pause |
 | Start + Select (hold 1 s) | Quit |
 
@@ -95,11 +101,11 @@ Everything can be played with the D-pad alone. Under PortMaster, your device's u
 
 ## Saves and logs
 
-Progress and settings save automatically. A damaged save is reset, and the old file is kept as `save.txt.bak`.
+Progress and settings save automatically. The save is sealed: a damaged or hand-edited save is reset, and the old file is kept as `save.dat.bak`.
 
 | Package | Save | Log |
 |---|---|---|
-| PortMaster | `ports/0rbe/conf/save.txt` | `ports/0rbe/log.txt` |
+| PortMaster | `ports/0rbe/conf/save.dat` (`save.txt` up to 3.0 beta; carried over automatically) | `ports/0rbe/log.txt` |
 | Pak (2.0) | `Orbe/save.txt` in the frontend's shared user-data folder (the log's `save:` line shows the path) | `/Tools/tg5040/0rbe.pak/orbe-log.txt` |
 
 ## Compatibility
@@ -127,7 +133,7 @@ Tried it on another device? Please report it (see *Feedback*). What to test and 
 | Architecture | aarch64 |
 | Libraries | SDL2 ≥ 2.0.18, libm, glibc ≥ 2.17 — nothing else |
 | Canvas | 1024 × 768 (4:3), 1366 × 768 (16:9) or 1024 × 1024 (1:1), scaled to the display |
-| Graphics and audio | generated in real time |
+| Graphics and sound | generated in real time; the music is played from tracker modules built into the binary |
 | Source | closed; built with the `ghcr.io/loveretro/tg5040-toolchain` image (GCC 8.3) |
 
 ## Feedback
@@ -138,7 +144,7 @@ A useful report, after about 10 minutes of play:
 
 ```
 Device / firmware + version / screen:  (e.g. RG35XX H / muOS 2508.1 / 640x480)
-Version:                               (e.g. 2.0)
+Version:                               (shown on the About screen, e.g. 3.5)
 1 Does it start?  2 Can you read it?  3 Do the controls respond?
 4 Smooth / playable / too slow?  5 Does it stay up?  6 Sound and saves?
 Problems:                              (what you did, what happened; a photo helps)
