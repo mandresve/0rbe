@@ -53,6 +53,8 @@ Shoot orbs from the energy core into a chain spiraling toward a black hole. Matc
 
 ## Install
 
+> **0RBE 3.0 beta is out for testing** — required level goals, golden comets with a Jackpot, Orbit Challenges, shop boosts, a daily gift and the muOS controls fix. Get [`0rbe.zip` from the pre-release](https://github.com/mandresve/0rbe/releases/tag/v3.0-beta), install it the same way, and tell us how it runs (see [*Feedback*](#feedback)).
+
 0RBE is released for **PortMaster**, on any supported aarch64 handheld.
 
 The easiest way: open PortMaster on your device and install **0RBE** from the list ([port page](https://portmaster.games/port/?name=0rbe)).
@@ -111,7 +113,7 @@ Only what has actually run is listed; "not listed" means nobody has reported it 
 | Device | Firmware | Screen | Result |
 |---|---|---|---|
 | Trimui Brick Pro | NextUI, MinUI, NX Redux | 1024×768 (4:3) | ✅ developer's device |
-| RG CubeXX | muOS Andromeda | 720×720 (1:1) | ❌ ABXY did nothing, R1 / L2 acted as Start — fix coming in 3.0 |
+| RG CubeXX | muOS Andromeda | 720×720 (1:1) | ❌ on 2.0: ABXY did nothing, R1 / L2 acted as Start — fixed in the 3.0 beta, retest welcome |
 | Retroid Pocket 5 | ROCKNIX | 1920×1080 (16:9) | ⚠️ not fullscreen on an early build — fixed in 2.0, retest pending |
 
 Tried it on another device? Please report it (see *Feedback*). What to test and what is still missing: [`docs/TEST-MATRIX.md`](docs/TEST-MATRIX.md).
