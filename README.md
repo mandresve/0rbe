@@ -17,6 +17,7 @@
   <a href="https://github.com/mandresve/0rbe/releases/latest"><b>Download</b></a> ·
   <a href="#install">Install</a> ·
   <a href="#controls">Controls</a> ·
+  <a href="CHANGELOG.md">Changelog</a> ·
   <a href="https://discord.com/channels/1122861252088172575/1574802691413254245">Discord</a>
 </p>
 
