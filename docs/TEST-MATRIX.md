@@ -57,7 +57,9 @@ Please attach **`ports/0rbe/log.txt`**: it lists your screen, renderer, memory a
 |---|---|---|---|---|---|---|---|---|---|---|
 | Trimui Brick Pro | NextUI (pak) | 1024×768 | 1.0 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | owner, 2026-11-15; `docs/logs/2026-11-15-brick-pro-orbe-log.txt` |
 | Trimui Brick Pro | NextUI, MinUI, NX Redux (pak) | 1024×768 | 2.0 | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | owner, 2026-11-16 |
+| Trimui Brick Pro | NXRedux (PortMaster 2026.11.17) | 1024×768 | 3.0 test | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | owner, 2026-12-08 |
 | RG CubeXX | muOS Andromeda | 720×720 | 2.0 | ✅ | ⬜ | ❌ | ✅ | ✅ | ⬜ | tester, 2026-12-06; `docs/logs/testers/2026-12-06-rg-cubexx-muos.txt` |
+| RG CubeXX | muOS Andromeda | 720×720 | 3.0 beta | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | tester, 2026-12-08 ("all tests passed") |
 | Retroid Pocket 5 | ROCKNIX | 1920×1080 | 2.0 (pre-fix) | ⚠️ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | tester, 2026-11-16 |
 
 ## 3. Screen sizes

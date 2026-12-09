@@ -113,7 +113,7 @@ Only what has actually run is listed; "not listed" means nobody has reported it 
 | Device | Firmware | Screen | Result |
 |---|---|---|---|
 | Trimui Brick Pro | NextUI, MinUI, NX Redux | 1024×768 (4:3) | ✅ developer's device |
-| RG CubeXX | muOS Andromeda | 720×720 (1:1) | ❌ on 2.0: ABXY did nothing, R1 / L2 acted as Start — fixed in the 3.0 beta, retest welcome |
+| RG CubeXX | muOS Andromeda | 720×720 (1:1) | ✅ 3.0 beta: all checks passed (on 2.0, ABXY did nothing — fixed) |
 | Retroid Pocket 5 | ROCKNIX | 1920×1080 (16:9) | ⚠️ not fullscreen on an early build — fixed in 2.0, retest pending |
 
 Tried it on another device? Please report it (see *Feedback*). What to test and what is still missing: [`docs/TEST-MATRIX.md`](docs/TEST-MATRIX.md).
