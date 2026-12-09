@@ -8,6 +8,7 @@
   <a href="https://portmaster.games/port/?name=0rbe"><img src="https://img.shields.io/badge/PortMaster-available-1f6feb?style=flat-square" alt="Available on PortMaster"></a>
   <a href="https://github.com/mandresve/0rbe/releases/latest"><img src="https://img.shields.io/github/v/release/mandresve/0rbe?style=flat-square&label=release&color=f0a020" alt="Latest release"></a>
   <img src="https://img.shields.io/badge/arch-aarch64-555?style=flat-square" alt="aarch64">
+  <a href="https://discord.com/channels/1122861252088172575/1574802691413254245"><img src="https://img.shields.io/badge/testing-Discord-5865f2?style=flat-square" alt="Testing thread"></a>
   <img src="https://img.shields.io/badge/license-freeware-2ea043?style=flat-square" alt="Freeware">
 </p>
 
@@ -51,22 +52,16 @@ Shoot orbs from the energy core into a chain spiraling toward a black hole. Matc
 
 ## Install
 
-0RBE comes in two packages with the same game inside. Get them from the **[latest release](https://github.com/mandresve/0rbe/releases/latest)**.
-
-| You use | Download | Where it goes |
-|---|---|---|
-| **PortMaster** (any supported aarch64 handheld) | [`0rbe.zip`](https://github.com/mandresve/0rbe/releases/latest/download/0rbe.zip) | PortMaster's `autoinstall` folder |
-| **NextUI, MinUI, NX Redux** on Trimui Brick / Brick Pro | [`0rbe.pak.zip`](https://github.com/mandresve/0rbe/releases/latest/download/0rbe.pak.zip) | `/Tools/tg5040/` on the SD card |
-
-### PortMaster
+0RBE is released for **PortMaster**, on any supported aarch64 handheld.
 
 The easiest way: open PortMaster on your device and install **0RBE** from the list ([port page](https://portmaster.games/port/?name=0rbe)).
 
-To install by hand, copy `0rbe.zip` **as downloaded** (don't unzip and re-zip it) into PortMaster's `autoinstall` folder and open PortMaster. Then launch 0RBE from Ports.
+To install by hand, download [`0rbe.zip`](https://github.com/mandresve/0rbe/releases/latest/download/0rbe.zip) from the [latest release](https://github.com/mandresve/0rbe/releases/latest) and copy it **as downloaded** (don't unzip and re-zip it) into PortMaster's `autoinstall` folder and open PortMaster. Then launch 0RBE from Ports.
 
-### NextUI / MinUI / NX Redux pak
+<details>
+<summary><b>NextUI / MinUI / NX Redux pak (2.0 only)</b></summary>
 
-Extract `0rbe.pak.zip` and copy the whole `0rbe.pak` folder to the SD card so it looks like this:
+Version 2.0 was also released as a tool pak for the Trimui Brick / Brick Pro; later versions are PortMaster only. Download [`0rbe.pak.zip`](https://github.com/mandresve/0rbe/releases/download/v2.0/0rbe.pak.zip), extract it and copy the whole `0rbe.pak` folder to the SD card:
 
 ```
 /Tools/tg5040/0rbe.pak/launch.sh
@@ -74,7 +69,9 @@ Extract `0rbe.pak.zip` and copy the whole `0rbe.pak` folder to the SD card so it
 /Tools/tg5040/0rbe.pak/LICENSE.txt
 ```
 
-Launch 0RBE from **Tools**.
+Launch 0RBE from **Tools**. On PortMaster-capable firmware, prefer the PortMaster version.
+
+</details>
 
 ## Controls
 
@@ -100,11 +97,22 @@ Progress and settings save automatically. A damaged save is reset, and the old f
 | Package | Save | Log |
 |---|---|---|
 | PortMaster | `ports/0rbe/conf/save.txt` | `ports/0rbe/log.txt` |
-| Pak | `Orbe/save.txt` in the frontend's shared user-data folder (the log's `save:` line shows the path) | `/Tools/tg5040/0rbe.pak/orbe-log.txt` |
+| Pak (2.0) | `Orbe/save.txt` in the frontend's shared user-data folder (the log's `save:` line shows the path) | `/Tools/tg5040/0rbe.pak/orbe-log.txt` |
 
 ## Compatibility
 
-Developed and played on the **Trimui Brick Pro**; the pak is tested on NextUI, MinUI and NX Redux. The PortMaster package reads controllers through PortMaster's mappings and adapts to the screen, so it runs on other aarch64 devices.
+Developed and played on the **Trimui Brick Pro**. 0RBE reads controllers through PortMaster's mappings and adapts to the screen, so it is meant for every aarch64 device PortMaster supports.
+
+### Tested platforms
+
+Only what has actually run is listed; "not listed" means nobody has reported it yet, not that it fails.
+
+| Device | Firmware | Screen | Result |
+|---|---|---|---|
+| Trimui Brick Pro | NextUI, MinUI, NX Redux | 1024×768 (4:3) | ✅ developer's device |
+| Retroid Pocket 5 | ROCKNIX | 1920×1080 (16:9) | ⚠️ not fullscreen on an early build — fixed in 2.0, retest pending |
+
+Tried it on another device? Please report it (see *Feedback*).
 
 | | |
 |---|---|
@@ -116,7 +124,19 @@ Developed and played on the **Trimui Brick Pro**; the pak is tested on NextUI, M
 
 ## Feedback
 
-Bug reports, compatibility results and ideas are welcome in the **[0RBE thread on the PortMaster Discord](https://discord.com/channels/1122861252088172575/1574802691413254245)** or as a [GitHub issue](https://github.com/mandresve/0rbe/issues). Please include your device, firmware and the log file.
+Bug reports, compatibility results and ideas are welcome in the **[0RBE testing thread on the PortMaster Discord](https://discord.com/channels/1122861252088172575/1574802691413254245)** (join the [PortMaster Discord](https://discord.gg/eqjK6yNQS4) first if the link doesn't open) or as a [GitHub issue](https://github.com/mandresve/0rbe/issues).
+
+A useful report, after about 10 minutes of play:
+
+```
+Device / firmware + version / screen:  (e.g. RG35XX H / muOS 2508.1 / 640x480)
+Version:                               (e.g. 2.0)
+1 Does it start?  2 Can you read it?  3 Do the controls respond?
+4 Smooth / playable / too slow?  5 Does it stay up?  6 Sound and saves?
+Problems:                              (what you did, what happened; a photo helps)
+```
+
+Please attach `ports/0rbe/log.txt`: it lists your screen, renderer and controller.
 
 ## License
 
