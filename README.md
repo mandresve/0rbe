@@ -127,6 +127,8 @@ Only what has actually run is listed; "not listed" means nobody has reported it 
 | Trimui Brick Hammer | MinUI, NextUI | 1024×768 (4:3) | ✅ works (3.x beta) |
 | muOS device | muOS | — | ✅ works (3.x beta) |
 | 640×480 device | — | 640×480 (4:3) | ✅ works (3.x beta) |
+| 480×320 device | — | 480×320 (3:2) | ✅ all checks passed (3.x) |
+| muOS device | muOS | — | ✅ all checks passed (3.x) |
 
 Tried it on another device? Please report it (see *Feedback*). What to test and what is still missing: [`docs/TEST-MATRIX.md`](docs/TEST-MATRIX.md).
 

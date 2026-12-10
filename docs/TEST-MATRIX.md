@@ -21,7 +21,7 @@ Ensure your game has been tested on all major CFWs:
 
 ### Resolution Tests
 Test all major resolutions:
-- [ ] 480x320 (Optional)
+- [x] 480x320 (Optional)
 - [x] 640x480
 - [x] 720x720 (Optional)
 - [x] Higher resolutions (e.g., 1280x720) — 1920x1080 (Retroid Pocket 5)
@@ -69,15 +69,17 @@ Please attach **`ports/0rbe/log.txt`**: it lists your screen, renderer, memory a
 | Trimui Brick Hammer | MinUI, NextUI | 1024×768 | 3.x beta | ✅ | ◐ | ◐ | ◐ | ◐ | ◐ | owner's summary, 2026-12-09 ("OK")|
 | (muOS device) | muOS | — | 3.x beta | ✅ | ◐ | ◐ | ◐ | ◐ | ◐ | owner's summary, 2026-12-09 ("tested")|
 | (640×480 device) | — | 640×480 | 3.x beta | ✅ | ◐ | ◐ | ◐ | ◐ | ◐ | owner's summary, 2026-12-09 ("OK")|
+| (480×320 device) | — | 480×320 | 3.x | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | owner's summary, 2026-12-10 ("all tests passed") |
+| (muOS device) | muOS | — | 3.x | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | owner's summary, 2026-12-10 ("all tests passed") |
 
 ## 3. Screen sizes
 
 | Screen | 480×320 | 640×480 | 720×720 | 1024×768 | 1280×720 | 1920×1080 |
 |---|---|---|---|---|---|---|
-| Title | ⬜ | ◐ | ✅ | ✅ | ⬜ | ◐ |
-| Galaxy map | ⬜ | ◐ | ✅ | ✅ | ⬜ | ◐ |
-| Play (HUD, banners) | ⬜ | ◐ | ✅ | ✅ | ⬜ | ◐ |
-| Pause, results | ⬜ | ◐ | ✅ | ✅ | ⬜ | ◐ |
-| Shop | ⬜ | ◐ | ✅ | ✅ | ⬜ | ◐ |
-| Records | ⬜ | ◐ | ✅ | ✅ | ⬜ | ◐ |
-| Settings, controls, about | ⬜ | ◐ | ✅ | ✅ | ⬜ | ◐ |
+| Title | ✅ | ◐ | ✅ | ✅ | ⬜ | ◐ |
+| Galaxy map | ✅ | ◐ | ✅ | ✅ | ⬜ | ◐ |
+| Play (HUD, banners) | ✅ | ◐ | ✅ | ✅ | ⬜ | ◐ |
+| Pause, results | ✅ | ◐ | ✅ | ✅ | ⬜ | ◐ |
+| Shop | ✅ | ◐ | ✅ | ✅ | ⬜ | ◐ |
+| Records | ✅ | ◐ | ✅ | ✅ | ⬜ | ◐ |
+| Settings, controls, about | ✅ | ◐ | ✅ | ✅ | ⬜ | ◐ |
