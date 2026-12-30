@@ -46,7 +46,7 @@ even "it doesn't start".
 
 ```
 Device / firmware + version / screen:  (e.g. RG35XX H / muOS 2508.1 / 640x480)
-Version:                               (shown on the About screen, e.g. 3.0 BETA)
+Version:                               (shown on the About screen, e.g. 4.0)
 1-6:                                   (short answers; for 4: smooth / playable / too slow)
 Problems:                              (what you did, what happened; a photo helps)
 ```
@@ -61,6 +61,7 @@ Please attach **`ports/0rbe/log.txt`**: it lists your screen, renderer, memory a
 | Trimui Brick Pro | NextUI, MinUI, NX Redux (pak) | 1024×768 | 2.0 | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | owner, 2026-11-16 |
 | Trimui Brick Pro | NXRedux (PortMaster 2026.11.17) | 1024×768 | 3.0 test | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | owner, 2026-12-08 |
 | Trimui Brick Pro | NXRedux (PortMaster) | 1024×768 | 3.5 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | owner, 2026-12-09: everything that worked in 2.0 works in 3.5; `docs/logs/brick-3.5-log.txt` |
+| Trimui Brick Pro | NXRedux | 1024×768 | 4.0 | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | scripted start, 2026-12-29 |
 | RG CubeXX | muOS Andromeda | 720×720 | 2.0 | ✅ | ⬜ | ❌ | ✅ | ✅ | ⬜ | tester, 2026-12-06; `docs/logs/testers/2026-12-06-rg-cubexx-muos.txt` |
 | RG CubeXX | muOS Andromeda | 720×720 | 3.0 beta | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | tester, 2026-12-08 ("all tests passed") |
 | Retroid Pocket 5 | ROCKNIX | 1920×1080 | 2.0 (pre-fix) | ⚠️ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | tester, 2026-11-16 |

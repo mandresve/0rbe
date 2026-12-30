@@ -3,6 +3,130 @@
 All notable changes to 0RBE, by version, newest first. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Downloads: [releases](https://github.com/mandresve/0rbe/releases) · [PortMaster](https://portmaster.games/port/?name=0rbe).
 
+## [4.0] — 2026-12-29
+
+Capsules and cores with powers for the Journey, Rapid Fire, Overdrive, Constellations, eleven new songs, clearer orb colors
+and a full pass on lighting, menus, physics and performance. Your 3.5 save carries over.
+
+### Added
+- Play shows Journey difficulty and keeps today’s winning Daily Orbit code. Daily runs last longer and use the same equipment bonuses for everyone.
+- Each difficulty remembers its own Journey and records. Existing progress stays with your saved difficulty.
+- **Eleven new songs** (32 in all): ten join the Journey rotation, so a level's song comes back every 24 levels
+  instead of every 14, and a fourth boss song takes turns with the other three. Endless plays them too.
+- All shop tabs share a larger preview and single-line listings. The selected item shows its full name
+  and effect. Capsule stock and collection progress occupy the same strip.
+- **Journey capsules**: one-use aids bought with stardust, up to three of each. Stasis stops the chain for
+  three seconds (after the tutorial), Reflux pushes it back (level 11), Spectrum makes two shots match the
+  group they hit (level 15), Echo makes each of three matching shots stop the chain (level 21), Shield
+  repels a chain at the hole (level 31, 70 dust) and Overcharge doubles group points for ten seconds
+  (level 41, 80 dust).
+- Browse six shop tabs. Press Y to compare cores with powers or X to open Journey capsules.
+  Press A to review the cost and balance, left/right to adjust quantity and A again to buy. B cancels.
+  Press X on an owned powered core or capsule to equip it.
+- **Capsules are quick to use**: tap **X** while playing. Holding X is still the precise crosshair, and
+  pressing it while you move the crosshair never spends a capsule. The capsule's icon at the top of the
+  screen shows the key, or a lock while it can't be used yet. In pause, X or the capsule panel under the
+  menu uses it too.
+- Equip a capsule once, with X in the shop's capsule tab or on the level card: it stays equipped for
+  retries and later levels while you have that capsule. The level card shows which one you carry.
+  Controls lists the new button.
+- Glacier slows the chain on a gap match. Pulsar charges Nova on deep cascades. Using either new ability
+  or a capsule keeps your stars and tracks a separate best score.
+- The six main actions float below the logo with centered labels. Main menu, Settings and Pause share new action symbols and quicker transitions. The mode menu shows
+  Endless and Time Attack personal bests.
+- The map and level briefing share a planet for each sector. The route keeps your destination in view
+  when jumping ten levels. Sector progress stays on the map.
+- The galaxy map shows how many stars you have earned in the current sector. Follow the lit path and look for the
+  white marker under your selected level.
+- Results show a star you moved closer to earning, its requirement and how far you got.
+- Twelve steps under the score show how close you are to Fever and Overdrive.
+- **Rapid Fire**: equip the TWIN STAR core to fire again while your shots are still flying. Fire two orbs of the same
+  color quickly: the first match glows and waits a moment for the second, and they pop together as one bigger group.
+  Shop items now start to carry upgrades as well as looks: a gold star marks them.
+- **Overdrive**: keep a combo going and the game climbs with you — the music drives harder, the sky glows in your
+  core's color, every step is felt in the vibration. Reach a combo of 12 and OVERDRIVE starts: triple points for
+  8 seconds (Fever at 6 is still there).
+- **Constellations** in RECORDS: your achievements drawn as a sky of 13 constellations (and one more to find). Stars
+  light up as you unlock achievements, lines join them, and completing a constellation pays a stardust reward.
+- **Records in the pause menu**: pause a level and pick RECORDS to see your best on it — stars, score, time, the
+  ace time, chain and combo, laid out like the results screen. It's grayed out on a level you haven't played yet.
+- **Comet Strike**: shoot through a shooting star and make a match with that same orb for a big bonus — and if that
+  match sets off a chain reaction, the COMET CHAIN pays even more.
+
+### Changed
+- **Shots have weight:** a square hit sounds, vibrates and sparks more than a graze, a swap clicks into place (and can be
+  taken back midway), and the danger's heartbeat is seen, heard and felt at once.
+- The world you pick on the map flies into the level card, the results rise over the board, and a win lights up the sky.
+- Reversing the crosshair, or holding X, starts as gently as a fresh tap.
+- The orbs roll under a steady reflection. Deeper tracks and thinner highlights help separate the chain from the sky.
+- Each Rapid Fire shot leaves its own trail. Swaps, impacts and combos have clearer motion cues.
+- The title, galaxy map, menus and HUD share new lighting and sharper focus indicators. Settings switches
+  respond immediately, even when you change direction mid-animation.
+- **Less heat in the title and menus:** left alone for a few seconds they draw half the frames; any button brings the full
+  rate back at once. Playing always stays at 60 frames a second, with a little less work for the processor.
+- **Longer battery life and a cooler console in pause:** left alone, the pause menu uses about a quarter of the
+  processor time it did. Any button brings it back at once.
+- **Smoother play:** the first banners of a level no longer drop frames, and the game saves in the background.
+- **Orb colors are easier to tell apart** in both palettes: blue is a real blue (it could pass for green), violet is
+  bluer and pink lighter (they could pass for each other). In High contrast the purple is a true purple, the bluish
+  green is darker against sky blue, and the dark rim is a thin edge, so the orbs no longer look smaller.
+- **Chain Freeze freezes the sky**, not the colors: the orbs wear clear ice, while the stars, the nebula, the black
+  hole and the portals stop and frost creeps in from the screen's edges. It all starts again when the chain thaws.
+- Releases keep the log quiet: only errors reach `log.txt`, so long sessions don't keep writing to your card. To
+  send a full log with a report, add the line `export ORBE_LOG=1` after `cd "$GAMEDIR"` in `0RBE.sh`.
+- The Hole Shield (power-up, capsule and SECOND WIND) shoves the chain back about half as far again when it saves you.
+- Settings is available from the title only. Pause and results now follow the same retry rules for each mode.
+- The mode list has animated emblems and shows where Journey resumes. Menus share a selection light and shorter
+  fades. Tabs have their own underline. Button hints follow the actions available on the selected row.
+- The shop shows how much stardust you still need and marks all five collection rewards on a progress bar.
+- The stardust counter stays in the same place across screens. Active power timers sit together in the center
+  and show the seconds or shots left.
+- The level card is cleaner: no more section headings. One line each for the objective (with the level's
+  colors), the mission, what's new on the board and the replay rule, then your capsule, then Start.
+- Settings stays centered whether you open it from the title or from pause.
+- A moving sunrise lights the title. The front orb and reticle keep the color A fires, the center previews the next
+  orb, and a charged Nova glows behind them. The white rim lights when you can shoot.
+- The map reuses the selected layout and retries reuse the track. The laser has a soft edge and a bright center.
+- Controller prompts now use dark keys with white lettering and colored rims. Shoulder buttons, direction
+  controls and system buttons have distinct shapes. Key groups scale together in translated hints.
+- The game reuses letters when drawing new labels as you switch screens.
+- **The laser beam** now ends right on the orb it will hit, and rings that orb in red, so you see the exact target.
+- **Faster loading**. The game uses spare CPU cores to build skies and orb skins. The sound engine also does less work.
+
+### Fixed
+- Score popups spread apart during cascades and stay clear of the level clock. Short timer bars now show their remaining fill.
+- A sudden drop in pressure no longer makes the black hole jump backwards.
+- Power-up icons and color symbols can be read together on the same orb.
+- **Orbs roll like marbles on tight bends:** they no longer pile up or pass through each other at corners or while the
+  chain makes room for a shot.
+- **The vibration could keep running after quitting** with the exit hotkey (Start + Select) while it vibrated, until
+  the console was powered off. The motor now stops however the game ends.
+- A power cut or a write error while saving could cost the save, or bring back an older one: the newest good save is kept.
+- **A controller that disconnects works again when it comes back**, and the level pauses meanwhile.
+- Leaving Endless, the Daily Orbit or Time Attack returns to the game modes, on the one you left.
+- Firing the Nova now has its own sound and vibration, even if it misses.
+- Turning the console's clock back no longer gives the daily gift again or reopens a Daily Orbit you already won.
+- Refilling a cleared track no longer hurries orbs that are already well along it toward the hole, and the refill
+  ends as soon as the front orb reaches its usual mark.
+- Freeze, Slow and Gravity Reverse act the same on a refilling chain. Slow no longer weakens a Reverse, and a
+  Reverse always leaves the front orb in view.
+- A Laser shot keeps its straight path through fields even if the Laser runs out while it flies. A Shield that runs
+  out on the very frame the chain reaches the hole still saves you.
+- Nothing covers the core any more: messages, score popups, the last-seconds countdown, the Nova and power-up
+  timers and the tutorial panel all stay off it, and effects pass beneath it. When Nova is ready it shows as a
+  small glowing third orb behind the core, clear of the two regular orbs.
+- Nova ready has a sound of its own — a rising swell that ignites into shimmering bells — instead of the
+  arpeggio it shared with the charge and win sounds.
+- The shield now rescues separated orbs pushed past the hole. Path bonus points are consistent across frame rates.
+- Completed runs survive a normal exit during the ending. Live stardust follows each mode’s payout rules.
+- Holding X or Select through resume cannot trigger a stray tap.
+- Daily Orbit wins now show the stars you hear. Results show your saved stardust balance after replay and mode payouts.
+- Purchase effects appear in every shop tab. Changing items clears the old trail and any price warning.
+- A no-Nova goal reminds you to save the Nova when it charges. Achievement notices leave the result title clear.
+- Messages such as NOVA READY no longer cover the core, so you always see the next orb's color.
+- A shooting star on screen when the level ends no longer freezes: it flies on and away.
+- RECORDS → Achievements: the name under CLOSEST no longer overlaps the percentage.
+
 ## [3.5] — 2026-12-09
 
 3.5 is the first full release since 2.0: the 3.0 beta, everything built after it for testing (the 3.1 and 3.2 betas, never released on their own) and a refinement pass.
@@ -206,6 +330,7 @@ Downloads: [releases](https://github.com/mandresve/0rbe/releases) · [PortMaster
 - Crosshair aiming with the D-pad and both sticks; shop with cores and trails bought with stardust.
 - Graphics, sound effects and music all generated in code; English and Spanish.
 
+[4.0]: https://github.com/mandresve/0rbe/releases/tag/v4.0
 [3.5]: https://github.com/mandresve/0rbe/releases/tag/v3.5
 [3.0 beta]: https://github.com/mandresve/0rbe/releases/tag/v3.0-beta
 [2.0]: https://github.com/mandresve/0rbe/releases/tag/v2.0

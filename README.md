@@ -25,7 +25,7 @@
 
 Shoot orbs from the energy core into a chain spiraling toward a black hole. Match three or more of a color, close the gaps to set off chain reactions, and keep the combo alive.
 
-**0RBE** is a small native program that makes everything as it runs: the orbs, skies, black holes, its own typeface and every sound effect are generated in code, and its twenty-one original songs are tracker modules written as code and built into the program. No images, audio files, fonts or extra libraries are bundled — just one binary and the system's SDL2.
+**0RBE** is a small native program that makes everything as it runs: the orbs, skies, black holes, its own typeface and every sound effect are generated in code, and its thirty-two original songs are tracker modules written as code and built into the program. No images, audio files, fonts or extra libraries are bundled — just one binary and the system's SDL2.
 
 <p align="center">
   <img src="images/fever.jpg" alt="Fever and combos on Twin Rivers" width="49%">
@@ -40,12 +40,13 @@ Shoot orbs from the energy core into a chain spiraling toward a black hole. Matc
 - **A guided tutorial** — the first level teaches every mechanic step by step, and the chain waits for you; replay it from Settings.
 - **Records to beat** — every level keeps your best time, chain and combo; the results screen shows what you're up against and lights up a record broken.
 - **19 track layouts** — spirals, star spirals, switchbacks, cascades, loops, tunnels and bridges.
-- **Deep chain play** — combos up to ×10, gap shots, chain reactions, comets, the Nova orb and 10 power-ups.
+- **Deep chain play** — combos up to ×10, gap shots, chain reactions, comets (strike one for a bonus), the Nova orb and 10 power-ups; a combo of 12 starts **Overdrive**, triple points for eight seconds.
 - **Sector mechanics** — twin paths, rail cores, asteroid and frozen orbs, wormholes, and bosses that surge or move the black hole.
 - **Board mechanics** — mirrors that bank your shots, portals the chain dives through and EM fields that bend your shots, introduced one at a time.
-- **An original soundtrack** — 21 songs, three of them for the bosses, written for the game and played by its own tracker; the music presses on as the chain nears the black hole.
+- **An original soundtrack** — 32 songs, four of them for the bosses, written for the game and played by its own tracker; the music presses on as the chain nears the black hole.
 - **Four difficulty curves** — Relaxed, Normal, Hard and Expert.
-- **Progression** — 126 achievements, a goal for every level, win streaks, ace medals, detailed statistics, and a shop with 100 cosmetics (cores, trails, orb skins, skies and black holes) bought with stardust.
+- **Progression** — 126 achievements drawn as constellations, a goal for every level, win streaks, ace medals, detailed statistics, and a shop with 100 cosmetics (cores, trails, orb skins, skies and black holes) bought with stardust.
+- **Journey supplies** — one-use capsules (stop or push back the chain, shield the black hole, double your points…) used with a tap of X, and cores with powers such as Rapid Fire. Wins that use them keep their stars and have a separate best score.
 - **Seven languages** — English, Español, Italiano, Français, Deutsch, Português, Nederlands.
 - **Any screen shape** — 4:3, 16:9 and 1:1 layouts around the same playfield; other shapes get thin bars.
 - **Vibration** on devices with a rumble motor or a controller that supports it.
@@ -62,8 +63,7 @@ Shoot orbs from the energy core into a chain spiraling toward a black hole. Matc
 
 The easiest way: open PortMaster on your device and install **0RBE** from the list ([port page](https://portmaster.games/port/?name=0rbe)).
 
-<!-- RELEASE: keep this line until PortMaster merges 3.5, then delete it (docs/release/release-3.5-runbook.md §6) -->
-> PortMaster's list still installs 2.0 while it reviews 3.5; for 3.5 now, install the zip by hand (below).
+> PortMaster's list installs 3.5 until its 4.0 update is out; for 4.0 now, install the zip by hand (below).
 
 To install by hand, download [`0rbe.zip`](https://github.com/mandresve/0rbe/releases/latest/download/0rbe.zip) from the [latest release](https://github.com/mandresve/0rbe/releases/latest) and copy it **as downloaded** (don't unzip and re-zip it) into PortMaster's `autoinstall` folder and open PortMaster. Then launch 0RBE from Ports.
 
@@ -91,6 +91,7 @@ Launch 0RBE from **Tools**. On PortMaster-capable firmware, prefer the PortMaste
 | D-pad / sticks | Move the crosshair · navigate menus |
 | L1 / R1 (hold) | Move the crosshair faster |
 | X (hold) | Precise aim |
+| X (tap) | Use the equipped capsule (Journey) |
 | A / R2 | Shoot · confirm |
 | B / L2 | Swap the next orb · back |
 | Y | Fire the Nova orb (when ready) |
@@ -120,7 +121,7 @@ Only what has actually run is listed; "not listed" means nobody has reported it 
 
 | Device | Firmware | Screen | Result |
 |---|---|---|---|
-| Trimui Brick Pro | NextUI, MinUI, NX Redux | 1024×768 (4:3) | ✅ developer's device — 3.5: everything that worked in 2.0 works |
+| Trimui Brick Pro | NextUI, MinUI, NX Redux | 1024×768 (4:3) | ✅ developer's device — 3.5: everything that worked in 2.0 works; 4.0 starts, reports welcome |
 | RG CubeXX | muOS Andromeda | 720×720 (1:1) | ✅ 3.0 beta: all checks passed (on 2.0, ABXY did nothing — fixed) |
 | Retroid Pocket 5 | ROCKNIX | 1920×1080 (16:9) | ✅ works (3.x beta; an early build wasn't fullscreen — fixed) |
 | XF40H | ROCKNIX (Aurknix) | 720×720 (1:1) | ✅ works (3.x beta) |
@@ -148,13 +149,14 @@ A useful report, after about 10 minutes of play:
 
 ```
 Device / firmware + version / screen:  (e.g. RG35XX H / muOS 2508.1 / 640x480)
-Version:                               (shown on the About screen, e.g. 3.5)
+Version:                               (shown on the About screen, e.g. 4.0)
 1 Does it start?  2 Can you read it?  3 Do the controls respond?
 4 Smooth / playable / too slow?  5 Does it stay up?  6 Sound and saves?
 Problems:                              (what you did, what happened; a photo helps)
 ```
 
-Please attach `ports/0rbe/log.txt`: it lists your screen, renderer and controller.
+Please attach `ports/0rbe/log.txt` after adding the line `export ORBE_LOG=1` below `cd "$GAMEDIR"` in `0RBE.sh`
+(releases log only errors otherwise): it lists your screen, renderer and controller.
 
 ## License
 
